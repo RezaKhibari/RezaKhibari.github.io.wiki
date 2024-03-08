@@ -1,1 +1,1 @@
-&copy; 2024 RezaKhibari
+&copy; 2024 RezaKhibari. 
